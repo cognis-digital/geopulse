@@ -38,13 +38,72 @@ geopulse is the adapter layer:
 
 ## Install
 
+**Prerequisites:** Python **3.10+** (3.10 / 3.11 / 3.12 are CI-tested) and `git`.
+geopulse has **no third-party dependencies** — the core is pure standard library
+(`urllib` + `xml` + `zipfile`). No compilers, no build tools.
+
+The installers create an isolated virtualenv at `./.venv`, install geopulse in
+editable mode, verify the CLI, and print next steps. They are idempotent — safe
+to re-run.
+
+<details open><summary><b>Windows (PowerShell)</b></summary>
+
+```powershell
+git clone https://github.com/cognis-digital/geopulse
+cd geopulse
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+.\.venv\Scripts\Activate.ps1
+geopulse list-sources
+```
+</details>
+
+<details><summary><b>macOS</b></summary>
+
 ```bash
 git clone https://github.com/cognis-digital/geopulse
 cd geopulse
-pip install -e .          # stdlib only; pip just wires the `geopulse` command
+./install.sh
+. .venv/bin/activate
+geopulse list-sources
 ```
+</details>
 
-Python 3.10–3.12. **No third-party dependencies** (urllib + xml + zipfile only).
+<details><summary><b>Linux</b></summary>
+
+```bash
+git clone https://github.com/cognis-digital/geopulse
+cd geopulse
+./install.sh
+. .venv/bin/activate
+geopulse list-sources
+```
+</details>
+
+<details><summary><b>Docker</b></summary>
+
+```bash
+docker build -t geopulse:local .
+docker run --rm geopulse:local list-sources
+# export an ATAK data package to the current directory (offline by default):
+docker run --rm -v "$PWD:/out" geopulse:local --offline export -c all -f datapackage -o /out/sa.zip
+```
+</details>
+
+<details><summary><b>pip / pipx (any OS, no clone)</b></summary>
+
+```bash
+pip install "git+https://github.com/cognis-digital/geopulse.git"
+pipx install "git+https://github.com/cognis-digital/geopulse.git"   # isolated CLI
+```
+</details>
+
+**Make targets** (Linux/macOS/Windows with GNU make): `make install` · `make test`
+· `make demo` · `make lint` · `make clean` · `make docker`.
+
+**Run it:** after install the `geopulse` command is on your PATH inside the venv.
+`python -m geopulse <cmd>` works everywhere too (handy on Windows if `Scripts\`
+isn't on PATH). Set `GEOPULSE_OFFLINE=1` (or pass `--offline`) to run purely from
+bundled samples with no network.
 
 ## Quick start
 
