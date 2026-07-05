@@ -1,33 +1,26 @@
-# Disclaimer
+# Disclaimer & Legal Notice
 
-geopulse is an **open situational-awareness / disaster-response / OSINT** tool.
-It aggregates and reformats **public** data feeds for awareness and coordination.
+(c) 2026 Cognis Digital LLC (Wyoming, USA). All rights reserved.
+Licensed under the Cognis Open Collaboration License (COCL) v1.0 - see LICENSE.
 
-## Scope
+## No Warranty & Limitation of Liability
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, express or implied, including merchantability, fitness for a particular purpose, and non-infringement. IN NO EVENT SHALL Cognis Digital LLC, its members, or contributors BE LIABLE for any claim, loss, or damages (direct, indirect, incidental, consequential, or punitive) arising from or in connection with the Software or its use, even if advised of the possibility. You assume all risk and are solely responsible for your use.
 
-geopulse is strictly for **defensive situational awareness, disaster response,
-and force protection**. It produces benign awareness/sensor/alert markers.
+## Authorized Use Only (dual-use security software)
+Use only against systems, networks, accounts, and data you own or are **explicitly authorized in writing** to test, and in full compliance with applicable law. You are solely responsible for your use. Unauthorized use may be illegal.
 
-geopulse does **not** provide, and must **not** be used for:
+## AI Output Notice
+AI/ML outputs are probabilistic and may be inaccurate, incomplete, biased, or fabricated ("hallucinations"). Verify independently before relying on them; do not use outputs as the sole basis for consequential decisions.
 
-- targeting, target designation, or fire-control;
-- weapon guidance, cueing, or employment;
-- any kill-chain function or offensive operation.
+## Defensive / OSINT Use Only
+Provided strictly for lawful situational-awareness, OSINT, force-protection, research, and educational use. **Not** for weaponization, targeting, autonomous-weapon control, or any use intended to cause physical harm.
 
-Cursor-on-Target output uses friendly/neutral awareness type codes only; hostile
-or suspect affiliation atoms are never emitted. This is enforced by an automated
-guardrail test.
-
-## Data
-
-- All data originate from third-party public providers under their own terms
-  (see the source table in `README.md`). Attribute them when you publish derived
-  products.
-- geopulse links to and caches fetched data locally; it does **not** bundle or
-  redistribute licensed datasets.
-- Feeds may be delayed, incomplete, or unavailable. Do not rely on geopulse as a
-  sole source for life-safety decisions. Verify against official sources.
-
-## No warranty
-
-Provided "as is", without warranty of any kind. See `LICENSE` (COCL-1.0).
+## License Terms (COCL v1.0 summary)
+- **Source-available, not OSI open-source.** Free for **Non-Commercial Use** (personal, research, education, authorized security testing, <=30-day internal eval).
+- **Commercial Use requires a separate license** - contact licensing@cognis.digital.
+- Retain this notice, the LICENSE, and all attribution in copies/derivatives; mark modified files as changed.
+- **Contributions** are licensed inbound=outbound and grant Cognis a perpetual, sublicensable, relicensable license (enables dual-licensing).
+- Limited patent grant; terminates if you initiate patent litigation over the Software.
+- No trademark rights to "Cognis"/"Cognis Digital" beyond customary attribution.
+- License terminates on uncured breach (30 days). Full terms govern: see LICENSE.
+Questions: legal@cognis.digital - https://cognis.digital
