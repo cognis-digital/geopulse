@@ -1,0 +1,261 @@
+{
+ "type": "FeatureCollection",
+ "metadata": {
+  "generated": 1783210440000,
+  "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_hour.geojson",
+  "title": "USGS All Earthquakes, Past Hour",
+  "status": 200,
+  "api": "2.4.0",
+  "count": 8
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 0.79,
+    "place": "8 km WNW of Cobb, CA",
+    "time": 1783209490530,
+    "updated": 1783209589027,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75389656",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75389656.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 10,
+    "net": "nc",
+    "code": "75389656",
+    "ids": ",nc75389656,",
+    "sources": ",nc,",
+    "types": ",nearby-cities,origin,phase-data,",
+    "nst": 6,
+    "dmin": 0.0154,
+    "rms": 0.06,
+    "gap": 128,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 0.8 - 8 km WNW of Cobb, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.809997558594,
+     38.8396682739258,
+     10.6899995803833
+    ]
+   },
+   "id": "nc75389656"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 2.25,
+    "place": "10 km ESE of Gilroy, CA",
+    "time": 1783209252980,
+    "updated": 1783209666050,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75389651",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75389651.geojson",
+    "felt": 1,
+    "cdi": 2.2,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 78,
+    "net": "nc",
+    "code": "75389651",
+    "ids": ",nc75389651,",
+    "sources": ",nc,",
+    "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,",
+    "nst": 65,
+    "dmin": 0.09997,
+    "rms": 0.15,
+    "gap": 57,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 2.3 - 10 km ESE of Gilroy, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.459999084473,
+     36.9804992675781,
+     5.32000017166138
+    ]
+   },
+   "id": "nc75389651"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 0.75,
+    "place": "9 km WNW of Cobb, CA",
+    "time": 1783209060630,
+    "updated": 1783209159020,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75389646",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75389646.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 9,
+    "net": "nc",
+    "code": "75389646",
+    "ids": ",nc75389646,",
+    "sources": ",nc,",
+    "types": ",nearby-cities,origin,phase-data,",
+    "nst": 7,
+    "dmin": 0.008193,
+    "rms": 0.02,
+    "gap": 118,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 0.8 - 9 km WNW of Cobb, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.824996948242,
+     38.8386650085449,
+     1.80999994277954
+    ]
+   },
+   "id": "nc75389646"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 1.69,
+    "place": "5 km SW of Ridgemark, CA",
+    "time": 1783208415840,
+    "updated": 1783208513853,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75389641",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75389641.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 44,
+    "net": "nc",
+    "code": "75389641",
+    "ids": ",nc75389641,",
+    "sources": ",nc,",
+    "types": ",nearby-cities,origin,phase-data,",
+    "nst": 19,
+    "dmin": 0.037,
+    "rms": 0.09,
+    "gap": 69,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 1.7 - 5 km SW of Ridgemark, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -121.405830383301,
+     36.7803344726562,
+     6.5
+    ]
+   },
+   "id": "nc75389641"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 0.89,
+    "place": "9 km WNW of Cobb, CA",
+    "time": 1783208301270,
+    "updated": 1783210341220,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75389636",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/nc75389636.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 12,
+    "net": "nc",
+    "code": "75389636",
+    "ids": ",nc75389636,",
+    "sources": ",nc,",
+    "types": ",nearby-cities,origin,phase-data,scitech-link,",
+    "nst": 10,
+    "dmin": 0.009363,
+    "rms": 0.01,
+    "gap": 90,
+    "magType": "md",
+    "type": "earthquake",
+    "title": "M 0.9 - 9 km WNW of Cobb, CA"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -122.823669433594,
+     38.8401679992676,
+     2.0699999332428
+    ]
+   },
+   "id": "nc75389636"
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "mag": 0.8,
+    "place": "29 km N of Four Mile Road, Alaska",
+    "time": 1783208191839,
+    "updated": 1783208274385,
+    "tz": null,
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ndrguk",
+    "detail": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/detail/aka2026ndrguk.geojson",
+    "felt": null,
+    "cdi": null,
+    "mmi": null,
+    "alert": null,
+    "status": "automatic",
+    "tsunami": 0,
+    "sig": 10,
+    "net": "ak",
+    "code": "a2026ndrguk",
+    "ids": ",aka2026ndrguk,",
+    "sources": ",ak,",
+    "types": ",origin,phase-data,",
+    "nst": 10,
+    "dmin": 0.3,
+    "rms": 0.4,
+    "gap": 206,
+    "magType": "ml",
+    "type": "earthquake",
+    "title": "M 0.8 - 29 km N of Four Mile Road, Alaska"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -149.065,
+     64.868,
+     3
+    ]
+   },
+   "id": "aka2026ndrguk"
+  }
+ ],
+ "bbox": [
+  -149.065,
+  35.296666666667,
+  1.5499999523163,
+  -117.80283333333,
+  64.868,
+  10.689999580383
+ ]
+}

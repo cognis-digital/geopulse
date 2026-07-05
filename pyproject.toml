@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "geopulse"
+version = "1.0.0"
+description = "Open situational-awareness data engine: real public feeds exported into ATAK and Google Earth formats."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "COCL-1.0" }
+authors = [{ name = "Cognis Digital LLC" }]
+keywords = ["situational-awareness", "ATAK", "TAK", "cursor-on-target", "cot",
+            "kml", "kmz", "google-earth", "osint", "gis", "geojson", "disaster-response"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: GIS",
+    "Intended Audience :: Information Technology",
+]
+dependencies = []  # stdlib only
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+geopulse = "geopulse.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cognis-digital/geopulse"
+Repository = "https://github.com/cognis-digital/geopulse"
+
+[tool.setuptools.packages.find]
+include = ["geopulse*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

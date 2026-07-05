@@ -1,0 +1,34 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.tsunami.sample.1",
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-149.90, 61.20],
+            [-149.40, 61.20],
+            [-149.40, 61.00],
+            [-149.90, 61.00],
+            [-149.90, 61.20]
+          ]
+        ]
+      },
+      "properties": {
+        "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.tsunami.sample.1",
+        "event": "Tsunami Advisory",
+        "severity": "Severe",
+        "urgency": "Expected",
+        "certainty": "Likely",
+        "effective": "2026-07-03T18:12:00-08:00",
+        "sent": "2026-07-03T18:12:00-08:00",
+        "expires": "2026-07-04T00:12:00-08:00",
+        "headline": "Tsunami Advisory issued for coastal areas of Southcentral Alaska",
+        "description": "A tsunami advisory is in effect. Strong currents and dangerous waves are expected. Move off the beach and out of harbors and marinas.",
+        "areaDesc": "Kodiak Island; Cook Inlet; Kenai Peninsula coast"
+      }
+    }
+  ]
+}

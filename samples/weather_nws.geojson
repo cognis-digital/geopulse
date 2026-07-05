@@ -1,0 +1,1143 @@
+{
+ "@context": [
+  "https://geojson.org/geojson-ld/geojson-context.jsonld",
+  {
+   "@version": "1.1",
+   "wx": "https://api.weather.gov/ontology#",
+   "@vocab": "https://api.weather.gov/ontology#"
+  }
+ ],
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.804db858a751254e4b5ae33f60d7d50668ee3e32.001.1",
+   "type": "Feature",
+   "geometry": null,
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.804db858a751254e4b5ae33f60d7d50668ee3e32.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.804db858a751254e4b5ae33f60d7d50668ee3e32.001.1",
+    "areaDesc": "Coastal Hancock; Coastal Washington",
+    "geocode": {
+     "SAME": [
+      "023009",
+      "023029"
+     ],
+     "UGC": [
+      "MEZ029",
+      "MEZ030"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/forecast/MEZ029",
+     "https://api.weather.gov/zones/forecast/MEZ030"
+    ],
+    "references": [],
+    "sent": "2026-07-04T20:14:00-04:00",
+    "effective": "2026-07-04T20:14:00-04:00",
+    "onset": "2026-07-05T08:00:00-04:00",
+    "expires": "2026-07-05T08:00:00-04:00",
+    "ends": "2026-07-05T20:00:00-04:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Moderate",
+    "certainty": "Likely",
+    "urgency": "Expected",
+    "event": "Beach Hazards Statement",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Caribou ME",
+    "headline": "Beach Hazards Statement issued July 4 at 8:14PM EDT until July 5 at 8:00PM EDT by NWS Caribou ME",
+    "description": "* WHAT....Warm temperatures in the lower to middle 80s may cause\npeople to underestimate the dangers of the cold water\ntemperatures which are currently around 50.\n\n* WHERE...Coastal Hancock and Coastal Washington Counties.\n\n* WHEN...From 8 AM EDT Sunday through Sunday evening.\n\n* IMPACTS...|he cold water temperatures can quickly cause\nhypothermia to anyone immersed in the waters. Anyone on boats\nor paddlecraft should use extreme caution to avoid this threat.",
+    "instruction": "A Beach Hazards Statement is issued on days when a significant\nnumber of boats and paddlecraft are expected to be out on the\nwater and when warm air temperatures may cause people to\nunderestimate the danger of the cold water. Paddle smart from the\nstart. Always wear your life jacket. Be aware of wind conditions,\ntides, and localized currents.",
+    "response": "Avoid",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "CFWCAR"
+     ],
+     "WMOidentifier": [
+      "WHUS41 KCAR 050014"
+     ],
+     "NWSheadline": [
+      "BEACH HAZARDS STATEMENT IN EFFECT FROM 8 AM EDT SUNDAY THROUGH SUNDAY EVENING"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "VTEC": [
+      "/O.NEW.KCAR.BH.S.0008.260705T1200Z-260706T0000Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-05T20:00:00-04:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "NWS"
+     ],
+     "NationalWeatherService": [
+      "BHS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b869cca9a9ec1e26000a8d3f11e0718120565327.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.51,
+       38.03
+      ],
+      [
+       -76.61,
+       38.15
+      ],
+      [
+       -76.84,
+       38.16
+      ],
+      [
+       -76.94,
+       38.21
+      ],
+      [
+       -77.06,
+       38.38
+      ],
+      [
+       -77.17,
+       38.33
+      ],
+      [
+       -77.29,
+       38.33
+      ],
+      [
+       -77.2,
+       38.4
+      ],
+      [
+       -77.01,
+       38.46
+      ],
+      [
+       -76.96,
+       38.35
+      ],
+      [
+       -76.84,
+       38.27
+      ],
+      [
+       -76.58,
+       38.23
+      ],
+      [
+       -76.51,
+       38.14
+      ],
+      [
+       -76.33,
+       38.07
+      ],
+      [
+       -76.24,
+       37.89
+      ],
+      [
+       -76.51,
+       38.03
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.b869cca9a9ec1e26000a8d3f11e0718120565327.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.b869cca9a9ec1e26000a8d3f11e0718120565327.001.1",
+    "areaDesc": "Chesapeake Bay from Drum Point MD to Smith Point VA; Tidal Potomac from Indian Head to Cobb Island MD; Tidal Potomac from Cobb Island MD to Smith Point VA",
+    "geocode": {
+     "SAME": [
+      "073534",
+      "073536",
+      "073537"
+     ],
+     "UGC": [
+      "ANZ534",
+      "ANZ536",
+      "ANZ537"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/forecast/ANZ534",
+     "https://api.weather.gov/zones/forecast/ANZ536",
+     "https://api.weather.gov/zones/forecast/ANZ537"
+    ],
+    "references": [],
+    "sent": "2026-07-04T20:14:00-04:00",
+    "effective": "2026-07-04T20:14:00-04:00",
+    "onset": "2026-07-04T20:14:00-04:00",
+    "expires": "2026-07-04T22:15:00-04:00",
+    "ends": "2026-07-04T22:15:00-04:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Likely",
+    "urgency": "Immediate",
+    "event": "Special Marine Warning",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Baltimore MD/Washington DC",
+    "headline": "Special Marine Warning issued July 4 at 8:14PM EDT until July 4 at 10:15PM EDT by NWS Baltimore MD/Washington DC",
+    "description": "SMWLWX\n\nThe National Weather Service in Sterling Virginia has issued a\n\n* Special Marine Warning for...\nChesapeake Bay from Drum Point MD to Smith Point VA...\nTidal Potomac from Cobb Island MD to Smith Point VA...\nTidal Potomac from Indian Head to Cobb Island MD...\n\n* Until 1015 PM EDT.\n\n* At 814 PM EDT, strong thunderstorms were located along a line\nextending from near Brent Point to 33 nm northwest of Cobham Bay,\nmoving east at 20 knots.\n\nHAZARD...Wind gusts 34 knots or greater.\n\nSOURCE...Radar indicated.\n\nIMPACT...Boaters in small craft could be thrown overboard by\nsuddenly higher winds and waves capsizing their vessel.\n\n* Locations impacted include...\nYeocomico River, Breton Bay, Saint Clements Bay, Piney Point, Mouth\nOf The Potomac River, Maryland Point, Nanjemoy Creek, Port Tobacco\nRiver, Colonial Beach, Cobb Island, Point Lookout, Tall Timbers,\nSwan Point, Coltons Point, Nomini Bay, Coles Point, Mathias Point,\nU.S. 301 Nice Memorial Bridge, Saint George Island, and Wicomico\nRiver.",
+    "instruction": "Move to safe harbor immediately as gusty winds and high waves are\nexpected.",
+    "response": "Avoid",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SMWLWX"
+     ],
+     "WMOidentifier": [
+      "WHUS51 KLWX 050014"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:14:00-00:00...storm...269DEG...21KT...38.42,-77.26 37.51,-77.26"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ],
+     "VTEC": [
+      "/O.NEW.KLWX.MA.W.0118.260705T0014Z-260705T0215Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-04T22:15:00-04:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SMW"
+     ],
+     "NationalWeatherService": [
+      "MAW"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64707eb0ae24aae9f5a576fbabb55593b6276f9c.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -96.99,
+       36.53
+      ],
+      [
+       -97.01,
+       36.51
+      ],
+      [
+       -97.03,
+       36.51
+      ],
+      [
+       -97.03,
+       36.33
+      ],
+      [
+       -96.92,
+       36.33
+      ],
+      [
+       -96.92,
+       36.25
+      ],
+      [
+       -96.82,
+       36.24
+      ],
+      [
+       -96.82,
+       36.16
+      ],
+      [
+       -96.62,
+       36.15
+      ],
+      [
+       -97.05,
+       35.94
+      ],
+      [
+       -97.14,
+       35.94
+      ],
+      [
+       -97.14,
+       35.95
+      ],
+      [
+       -97.19,
+       35.94
+      ],
+      [
+       -97.24,
+       35.97
+      ],
+      [
+       -97.36,
+       36.13
+      ],
+      [
+       -97.35,
+       36.16
+      ],
+      [
+       -97.38,
+       36.16
+      ],
+      [
+       -97.46,
+       36.27
+      ],
+      [
+       -97.46,
+       36.39
+      ],
+      [
+       -97,
+       36.54
+      ],
+      [
+       -96.99,
+       36.53
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.64707eb0ae24aae9f5a576fbabb55593b6276f9c.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.64707eb0ae24aae9f5a576fbabb55593b6276f9c.001.1",
+    "areaDesc": "Noble, OK; Payne, OK",
+    "geocode": {
+     "SAME": [
+      "040103",
+      "040119"
+     ],
+     "UGC": [
+      "OKC103",
+      "OKC119"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/county/OKC103",
+     "https://api.weather.gov/zones/county/OKC119"
+    ],
+    "references": [],
+    "sent": "2026-07-04T19:13:00-05:00",
+    "effective": "2026-07-04T19:13:00-05:00",
+    "onset": "2026-07-04T19:13:00-05:00",
+    "expires": "2026-07-04T20:00:00-05:00",
+    "ends": "2026-07-04T20:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Severe Thunderstorm Warning",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Norman OK",
+    "headline": "Severe Thunderstorm Warning issued July 4 at 7:13PM CDT until July 4 at 8:00PM CDT by NWS Norman OK",
+    "description": "SVROUN\n\nThe National Weather Service in Norman has issued a\n\n* Severe Thunderstorm Warning for...\nNoble County in northern Oklahoma...\nPayne County in central Oklahoma...\n\n* Until 800 PM CDT.\n\n* At 712 PM CDT, the leading edge of a large severe thunderstorm was\nlocated near Perry, moving southeast at 30 mph.\n\nHAZARD...Golf ball size hail and 70 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...People and animals outdoors will be injured. Expect hail\ndamage to roofs, siding, windows, and vehicles. Expect\nconsiderable tree damage. Wind damage is also likely to\nmobile homes, roofs, and outbuildings.\n\n* Locations impacted include...\nStillwater, Perry, Perkins, Yale, Morrison, Glencoe, Ripley, Red\nRock, Lake Carl Blackwell, Lake Mcmurtry, Lucien, Sooner Lake, and\nIngalls.",
+    "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+    "response": "Shelter",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SVROUN"
+     ],
+     "WMOidentifier": [
+      "WUUS54 KOUN 050013"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:12:00-00:00...storm...324DEG...27KT...36.29,-97.22"
+     ],
+     "windThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxWindGust": [
+      "70 MPH"
+     ],
+     "hailThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxHailSize": [
+      "1.75"
+     ],
+     "thunderstormDamageThreat": [
+      "CONSIDERABLE"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ],
+     "VTEC": [
+      "/O.NEW.KOUN.SV.W.0753.260705T0013Z-260705T0100Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-04T20:00:00-05:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SVR"
+     ],
+     "NationalWeatherService": [
+      "SVW"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.35832a96c349c9f45e6361cba030145b229c1652.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -95.69,
+       36.46
+      ],
+      [
+       -95.83,
+       36.12
+      ],
+      [
+       -95.92,
+       36.03
+      ],
+      [
+       -96.14,
+       36.02
+      ],
+      [
+       -96.41,
+       36.07
+      ],
+      [
+       -96.93,
+       36.41
+      ],
+      [
+       -96.66,
+       36.41
+      ],
+      [
+       -96.42,
+       36.46
+      ],
+      [
+       -96.32,
+       36.54
+      ],
+      [
+       -96.2,
+       36.76
+      ],
+      [
+       -95.69,
+       36.46
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.35832a96c349c9f45e6361cba030145b229c1652.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.35832a96c349c9f45e6361cba030145b229c1652.001.1",
+    "areaDesc": "Creek, OK; Osage, OK; Pawnee, OK; Rogers, OK; Tulsa, OK; Washington, OK",
+    "geocode": {
+     "SAME": [
+      "040037",
+      "040113",
+      "040117",
+      "040131",
+      "040143",
+      "040147"
+     ],
+     "UGC": [
+      "OKC037",
+      "OKC113",
+      "OKC117",
+      "OKC131",
+      "OKC143",
+      "OKC147"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/county/OKC037",
+     "https://api.weather.gov/zones/county/OKC113",
+     "https://api.weather.gov/zones/county/OKC117",
+     "https://api.weather.gov/zones/county/OKC131",
+     "https://api.weather.gov/zones/county/OKC143",
+     "https://api.weather.gov/zones/county/OKC147"
+    ],
+    "references": [],
+    "sent": "2026-07-04T19:13:00-05:00",
+    "effective": "2026-07-04T19:13:00-05:00",
+    "onset": "2026-07-04T19:13:00-05:00",
+    "expires": "2026-07-04T20:00:00-05:00",
+    "ends": "2026-07-04T20:00:00-05:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Severe Thunderstorm Warning",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Tulsa OK",
+    "headline": "Severe Thunderstorm Warning issued July 4 at 7:13PM CDT until July 4 at 8:00PM CDT by NWS Tulsa OK",
+    "description": "SVRTSA\n\nThe National Weather Service in Tulsa has issued a\n\n* Severe Thunderstorm Warning for...\nWest central Rogers County in northeastern Oklahoma...\nSoutheastern Osage County in northeastern Oklahoma...\nNortheastern Creek County in northeastern Oklahoma...\nSouthern Washington County in northeastern Oklahoma...\nSouthern Pawnee County in northeastern Oklahoma...\nTulsa County in northeastern Oklahoma...\n\n* Until 800 PM CDT.\n\n* At 713 PM CDT, severe thunderstorms were located along a line\nextending from 4 miles southwest of Okesa to 5 miles southeast of\nWynona to 5 miles southeast of Hominy to 3 miles south of Blackburn\nto 2 miles northeast of Pawnee, moving southeast at 45 mph.\n\nHAZARD...70 mph wind gusts and quarter size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Hail damage to vehicles is expected. Expect considerable\ntree damage. Wind damage is also likely to mobile homes,\nroofs, and outbuildings.\n\n* Locations in or near the path include...\nTulsa...                          Sand Springs...\nPawnee...                         Owasso...\nJenks...                          Skiatook...\nCatoosa...                        Collinsville...\nHominy...                         Cleveland...\nMannford...                       Barnsdall...\nSperry...                         Oologah...\nRamona...                         Ochelata...\nJennings...                       Avant...\nWestport...                       Vera...\n\nThis includes Interstate 44 between mile markers 213 and 232.",
+    "instruction": "For your protection move to an interior room on the lowest floor of a\nbuilding.",
+    "response": "Shelter",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SVRTSA"
+     ],
+     "WMOidentifier": [
+      "WUUS54 KTSA 050013"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:13:00-00:00...storm...308DEG...38KT...36.66,-96.18 36.49,-96.25 36.37,-96.33 36.33,-96.58 36.36,-96.77"
+     ],
+     "windThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxWindGust": [
+      "70 MPH"
+     ],
+     "hailThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxHailSize": [
+      "1.00"
+     ],
+     "thunderstormDamageThreat": [
+      "CONSIDERABLE"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ],
+     "VTEC": [
+      "/O.NEW.KTSA.SV.W.0307.260705T0013Z-260705T0100Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-04T20:00:00-05:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SVR"
+     ],
+     "NationalWeatherService": [
+      "SVW"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09f80938645ce037268616d9f11d3c8f0ce2a3f2.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -75.8,
+       38.7
+      ],
+      [
+       -75.8,
+       38.68
+      ],
+      [
+       -75.76,
+       38.69
+      ],
+      [
+       -75.71,
+       38.64
+      ],
+      [
+       -75.68,
+       38.46
+      ],
+      [
+       -76.16,
+       38.39
+      ],
+      [
+       -76.22,
+       38.51
+      ],
+      [
+       -76.2,
+       38.54
+      ],
+      [
+       -76.21,
+       38.56
+      ],
+      [
+       -76.24,
+       38.54
+      ],
+      [
+       -76.26,
+       38.59
+      ],
+      [
+       -76.16,
+       38.63
+      ],
+      [
+       -76.17,
+       38.62
+      ],
+      [
+       -76.16,
+       38.59
+      ],
+      [
+       -76.14,
+       38.6
+      ],
+      [
+       -76.11,
+       38.58
+      ],
+      [
+       -76.03,
+       38.57
+      ],
+      [
+       -75.99,
+       38.59
+      ],
+      [
+       -75.95,
+       38.67
+      ],
+      [
+       -75.9,
+       38.7
+      ],
+      [
+       -75.8,
+       38.7
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.09f80938645ce037268616d9f11d3c8f0ce2a3f2.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.09f80938645ce037268616d9f11d3c8f0ce2a3f2.001.1",
+    "areaDesc": "Dorchester; Wicomico",
+    "geocode": {
+     "SAME": [
+      "024019",
+      "024045"
+     ],
+     "UGC": [
+      "MDZ021",
+      "MDZ022"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/forecast/MDZ021",
+     "https://api.weather.gov/zones/forecast/MDZ022"
+    ],
+    "references": [],
+    "sent": "2026-07-04T20:12:00-04:00",
+    "effective": "2026-07-04T20:12:00-04:00",
+    "onset": "2026-07-04T20:12:00-04:00",
+    "expires": "2026-07-04T21:00:00-04:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Moderate",
+    "certainty": "Observed",
+    "urgency": "Expected",
+    "event": "Special Weather Statement",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Wakefield VA",
+    "headline": "Special Weather Statement issued July 4 at 8:12PM EDT by NWS Wakefield VA",
+    "description": "At 811 PM EDT, Doppler radar was tracking a strong thunderstorm near\nCambridge, moving east at 25 mph.\n\nHAZARD...Wind gusts up to 50 mph and heavy rain.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down small trees and blow around\nunsecured objects. Wind impacting handling of high profile\nvehicles. Reduced visibility and minor flooding possible.\n\nThis strong thunderstorm will be near...\nSecretary around 820 PM EDT.\nHurlock around 825 PM EDT.\n\nOther locations impacted by this storm include Galestown, Mardela\nSprings, Brookview, Eldorado, Woolford, East New Market, Church\nCreek, Bucktown, Lloyds, and Linkwood.",
+    "instruction": "If outdoors, consider seeking shelter inside a building.\n\nA Severe Thunderstorm Watch remains in effect until 1000 PM EDT for\nsoutheastern Maryland.",
+    "response": "Execute",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SPSAKQ"
+     ],
+     "WMOidentifier": [
+      "WWUS81 KAKQ 050012"
+     ],
+     "NWSheadline": [
+      "A STRONG THUNDERSTORM WILL IMPACT NORTHWESTERN WICOMICO AND DORCHESTER COUNTIES THROUGH 900 PM EDT"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:11:00-00:00...storm...250DEG...22KT...38.53,-76.04"
+     ],
+     "maxWindGust": [
+      "50 MPH"
+     ],
+     "maxHailSize": [
+      "0.00"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SPS"
+     ],
+     "NationalWeatherService": [
+      "SPS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13d73c5101092b86fa24b5883eeb494a31681655.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -103.34,
+       34.25
+      ],
+      [
+       -103.29,
+       34.21
+      ],
+      [
+       -103.39,
+       33.91
+      ],
+      [
+       -103.72,
+       33.85
+      ],
+      [
+       -103.72,
+       34.08
+      ],
+      [
+       -103.34,
+       34.25
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.13d73c5101092b86fa24b5883eeb494a31681655.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.13d73c5101092b86fa24b5883eeb494a31681655.001.1",
+    "areaDesc": "Roosevelt, NM",
+    "geocode": {
+     "SAME": [
+      "035041"
+     ],
+     "UGC": [
+      "NMC041"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/county/NMC041"
+    ],
+    "references": [],
+    "sent": "2026-07-04T18:12:00-06:00",
+    "effective": "2026-07-04T18:12:00-06:00",
+    "onset": "2026-07-04T18:12:00-06:00",
+    "expires": "2026-07-04T20:00:00-06:00",
+    "ends": "2026-07-04T20:00:00-06:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Likely",
+    "urgency": "Immediate",
+    "event": "Flash Flood Warning",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Albuquerque NM",
+    "headline": "Flash Flood Warning issued July 4 at 6:12PM MDT until July 4 at 8:00PM MDT by NWS Albuquerque NM",
+    "description": "FFWABQ\n\nThe National Weather Service in Albuquerque has issued a\n\n* Flash Flood Warning for...\nCentral Roosevelt County in east central New Mexico...\n\n* Until 800 PM MDT.\n\n* At 612 PM MDT, Doppler radar indicated thunderstorms producing\nheavy rain across the warned area. Between 1.5 and 3 inches of rain\nhave fallen. Additional rainfall amounts up to 1 inch are possible\nin the warned area. Flash flooding is ongoing or expected to begin\nshortly.\n\nHAZARD...Flash flooding caused by thunderstorms.\n\nSOURCE...Radar indicated.\n\nIMPACT...Flash flooding of small creeks and streams, urban areas,\nhighways, streets and underpasses as well as other poor\ndrainage and low-lying areas.\n\n* Some locations that will experience flash flooding include...\nPortales and Elida.\n\nFlooding may occur along NM Road 206 between Portales and Dora and\nalong NM Road 114 between Elida and Dora.",
+    "instruction": "Turn around, don't drown when encountering flooded roads. Most flood\ndeaths occur in vehicles.\n\nBe aware of your surroundings and do not drive on flooded roads.",
+    "response": "Avoid",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "FFWABQ"
+     ],
+     "WMOidentifier": [
+      "WGUS55 KABQ 050012"
+     ],
+     "flashFloodDetection": [
+      "RADAR INDICATED"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ],
+     "VTEC": [
+      "/O.NEW.KABQ.FF.W.0013.260705T0012Z-260705T0200Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-04T20:00:00-06:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "FFW"
+     ],
+     "NationalWeatherService": [
+      "FFW"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.37eb1dbd1bc1a7ee2825407ecf3a03d18f4a844b.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -102.62,
+       40.44
+      ],
+      [
+       -102.58,
+       40.55
+      ],
+      [
+       -102.57,
+       40.82
+      ],
+      [
+       -102.05,
+       40.81
+      ],
+      [
+       -102.05,
+       40.58
+      ],
+      [
+       -102.07,
+       40.44
+      ],
+      [
+       -102.62,
+       40.44
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.37eb1dbd1bc1a7ee2825407ecf3a03d18f4a844b.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.37eb1dbd1bc1a7ee2825407ecf3a03d18f4a844b.001.1",
+    "areaDesc": "Sedgwick County; Phillips County",
+    "geocode": {
+     "SAME": [
+      "008115",
+      "008095"
+     ],
+     "UGC": [
+      "COZ050",
+      "COZ051"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/forecast/COZ050",
+     "https://api.weather.gov/zones/forecast/COZ051"
+    ],
+    "references": [],
+    "sent": "2026-07-04T18:11:00-06:00",
+    "effective": "2026-07-04T18:11:00-06:00",
+    "onset": "2026-07-04T18:11:00-06:00",
+    "expires": "2026-07-04T19:00:00-06:00",
+    "ends": null,
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Moderate",
+    "certainty": "Observed",
+    "urgency": "Expected",
+    "event": "Special Weather Statement",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS Denver CO",
+    "headline": "Special Weather Statement issued July 4 at 6:11PM MDT by NWS Denver CO",
+    "description": "At 611 PM MDT, Doppler radar was tracking a line of strong\nthunderstorms extending from 4 miles southeast of Marks Butte to 9\nmiles southeast of Highland Center, or extending from 15 miles\nnorthwest of Holyoke to 15 miles southwest of Holyoke, moving east at\n15 mph.\n\nHAZARD...Wind gusts of 50 to 55 mph and penny size hail.\n\nSOURCE...Radar indicated.\n\nIMPACT...Gusty winds could knock down tree limbs and blow around\nunsecured objects. Minor damage to outdoor objects is\npossible.\n\nLocations impacted include...\nHolyoke, Paoli, Amherst, Sixteen-Mile Corner, Fairfield, Pleasant\nValley, Marks Butte and Highland Center.",
+    "instruction": "Monitor the weather situation closely and be alert for threatening\nweather conditions.",
+    "response": "Execute",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SPSBOU"
+     ],
+     "WMOidentifier": [
+      "WWUS85 KBOU 050011"
+     ],
+     "NWSheadline": [
+      "A LINE OF STRONG THUNDERSTORMS WILL IMPACT PHILLIPS AND SOUTHERN SEDGWICK COUNTIES UNTIL 7 PM MDT"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:11:00-00:00...storm...282DEG...14KT...40.77,-102.45 40.54,-102.46 40.42,-102.5"
+     ],
+     "maxHailSize": [
+      "0.75"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SPS"
+     ],
+     "NationalWeatherService": [
+      "SPS"
+     ]
+    }
+   }
+  },
+  {
+   "id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7baf655311625c60caa1a47bcc371afc33759425.001.1",
+   "type": "Feature",
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -76.5,
+       40.73
+      ],
+      [
+       -76.94,
+       40.64
+      ],
+      [
+       -76.95,
+       40.65
+      ],
+      [
+       -77,
+       40.64
+      ],
+      [
+       -77.12,
+       40.73
+      ],
+      [
+       -77.04,
+       40.92
+      ],
+      [
+       -76.32,
+       40.96
+      ],
+      [
+       -76.31,
+       40.8
+      ],
+      [
+       -76.5,
+       40.73
+      ]
+     ]
+    ]
+   },
+   "properties": {
+    "@id": "https://api.weather.gov/alerts/urn:oid:2.49.0.1.840.0.7baf655311625c60caa1a47bcc371afc33759425.001.1",
+    "@type": "wx:Alert",
+    "id": "urn:oid:2.49.0.1.840.0.7baf655311625c60caa1a47bcc371afc33759425.001.1",
+    "areaDesc": "Columbia, PA; Montour, PA; Northumberland, PA; Snyder, PA; Union, PA",
+    "geocode": {
+     "SAME": [
+      "042037",
+      "042093",
+      "042097",
+      "042109",
+      "042119"
+     ],
+     "UGC": [
+      "PAC037",
+      "PAC093",
+      "PAC097",
+      "PAC109",
+      "PAC119"
+     ]
+    },
+    "affectedZones": [
+     "https://api.weather.gov/zones/county/PAC037",
+     "https://api.weather.gov/zones/county/PAC093",
+     "https://api.weather.gov/zones/county/PAC097",
+     "https://api.weather.gov/zones/county/PAC109",
+     "https://api.weather.gov/zones/county/PAC119"
+    ],
+    "references": [],
+    "sent": "2026-07-04T20:11:00-04:00",
+    "effective": "2026-07-04T20:11:00-04:00",
+    "onset": "2026-07-04T20:11:00-04:00",
+    "expires": "2026-07-04T20:45:00-04:00",
+    "ends": "2026-07-04T20:45:00-04:00",
+    "status": "Actual",
+    "messageType": "Alert",
+    "category": "Met",
+    "severity": "Severe",
+    "certainty": "Observed",
+    "urgency": "Immediate",
+    "event": "Severe Thunderstorm Warning",
+    "sender": "w-nws.webmaster@noaa.gov",
+    "senderName": "NWS State College PA",
+    "headline": "Severe Thunderstorm Warning issued July 4 at 8:11PM EDT until July 4 at 8:45PM EDT by NWS State College PA",
+    "description": "SVRCTP\n\nThe National Weather Service in State College PA has issued a\n\n* Severe Thunderstorm Warning for...\nSouth central Columbia County in central Pennsylvania...\nSoutheastern Montour County in central Pennsylvania...\nNorthumberland County in central Pennsylvania...\nEastern Snyder County in central Pennsylvania...\nSoutheastern Union County in central Pennsylvania...\n\n* Until 845 PM EDT.\n\n* At 811 PM EDT, a severe thunderstorm was located over Kreamer,\nmoving east at 55 mph.\n\nHAZARD...70 mph wind gusts.\n\nSOURCE...Radar indicated.\n\nIMPACT...Expect considerable tree damage. Damage is likely to\nmobile homes, roofs, and outbuildings.\n\n* Locations impacted include...\nSunbury, Shamokin, Mount Carmel, Selinsgrove, Northumberland,\nMifflinburg, Kulpmont, Ashland, Winfield, Elysburg,\nFairview-Ferndale, and Riverside.",
+    "instruction": "This is a dangerous storm. To stay safe, immediately move inside a\nwell built structure and stay away from windows.\n\nContinuous cloud to ground lightning is occurring with this severe\nthunderstorm. Move indoors immediately. Lightning is one of nature's\nleading killers. Remember, if you can hear thunder, you are close\nenough to be struck by lightning.",
+    "response": "Shelter",
+    "note": null,
+    "parameters": {
+     "AWIPSidentifier": [
+      "SVRCTP"
+     ],
+     "WMOidentifier": [
+      "WUUS51 KCTP 050011"
+     ],
+     "eventMotionDescription": [
+      "2026-07-05T00:11:00-00:00...storm...260DEG...48KT...40.75,-76.94"
+     ],
+     "windThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxWindGust": [
+      "70 MPH"
+     ],
+     "hailThreat": [
+      "RADAR INDICATED"
+     ],
+     "maxHailSize": [
+      "Up to .75"
+     ],
+     "thunderstormDamageThreat": [
+      "CONSIDERABLE"
+     ],
+     "BLOCKCHANNEL": [
+      "EAS",
+      "NWEM",
+      "CMAS"
+     ],
+     "EAS-ORG": [
+      "WXR"
+     ],
+     "VTEC": [
+      "/O.NEW.KCTP.SV.W.0170.260705T0011Z-260705T0045Z/"
+     ],
+     "eventEndingTime": [
+      "2026-07-04T20:45:00-04:00"
+     ]
+    },
+    "scope": "Public",
+    "code": "IPAWSv1.0",
+    "language": "en-US",
+    "web": "http://www.weather.gov",
+    "eventCode": {
+     "SAME": [
+      "SVR"
+     ],
+     "NationalWeatherService": [
+      "SVW"
+     ]
+    }
+   }
+  }
+ ],
+ "title": "Current watches, warnings, and advisories",
+ "updated": "2026-07-05T00:15:21+00:00"
+}

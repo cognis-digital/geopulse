@@ -1,0 +1,42 @@
+[
+ {
+  "product_id": "K06W",
+  "issue_datetime": "2026-07-05 00:05:42.410",
+  "message": "Space Weather Message Code: WARK06\r\nSerial Number: 666\r\nIssue Time: 2026 Jul 05 0005 UTC\r\n\r\nCANCEL WARNING: Geomagnetic K-index of 6 expected \nCancel Serial Number: 665\nOriginal Issue Time: 2026 Jul 04 1357 UTC\nWrong date in the original end time. Warning was supposed to expire at 04/2100z.\r\n\nWrong date in the original end time. Warning was supposed to expire at 04/2100z.NOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state."
+ },
+ {
+  "product_id": "K05A",
+  "issue_datetime": "2026-07-04 23:00:54.203",
+  "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2038\r\nIssue Time: 2026 Jul 04 2300 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Jul 04 2301 UTC\nSynoptic Period: 2100-2400\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment:\r\n\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+ },
+ {
+  "product_id": "XX0S",
+  "issue_datetime": "2026-07-04 21:16:21.380",
+  "message": "Space Weather Message Code: SUMX01\r\nSerial Number: 220\r\nIssue Time: 2026 Jul 04 2116 UTC\r\n\r\nSUMMARY: X-ray Event exceeded X1 \nBegin Time: 2026 Jul 04 2029 UTC\nMaximum Time: 2026 Jul 04 2041 UTC\nEnd Time: 2026 Jul 04 2047 UTC\nXray Class: X1.3\nOptical Class: \nLocation: N15W75\nNoaa Scale: R3 - Strong\nComment: \r\n\nNOAA Scale: R3 - Strong\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact consists of large portions of the sunlit side of Earth, strongest at the sub-solar point.\r\nRadio - Wide area blackout of HF (high frequency) radio communication for about an hour."
+ },
+ {
+  "product_id": "BHIS",
+  "issue_datetime": "2026-07-04 21:15:03.507",
+  "message": "Space Weather Message Code: SUM10R\r\nSerial Number: 922\r\nIssue Time: 2026 Jul 04 2115 UTC\r\n\r\nSUMMARY: 10cm Radio Burst \nBegin Time: 2026 Jul 04 2040 UTC\nMaximum Time: 2026 Jul 04 2041 UTC\nEnd Time: 2026 Jul 04 2047 UTC\nPeak Flux: 890 sfu\nDuration: 7 minutes\nLatest Penticton Noon Flux: 161 sfu\nComment: \r\n\n"
+ },
+ {
+  "product_id": "TIIA",
+  "issue_datetime": "2026-07-04 21:12:25.427",
+  "message": "Space Weather Message Code: ALTTP2\r\nSerial Number: 1511\r\nIssue Time: 2026 Jul 04 2112 UTC\r\n\r\nALERT: Type II Radio Emission \nBegin Time: 2026 Jul 04 2043 UTC\nEstimate Velocity: 2714 km/s\nComment: \r\n\n"
+ },
+ {
+  "product_id": "XM5A",
+  "issue_datetime": "2026-07-04 20:43:17.890",
+  "message": "Space Weather Message Code: ALTXMF\r\nSerial Number: 538\r\nIssue Time: 2026 Jul 04 2043 UTC\r\n\r\nALERT: X-Ray Flux exceeded M5 \nThreshold Reached: 2026 Jul 04 2040 UTC\nNoaa Scale: R2 - Moderate\nComment: \r\n\nNOAA Scale: R2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact centered on sub-solar point on the sunlit side of Earth. Extent of blackout of HF (high frequency) radio communication dependent upon current X-ray Flux intensity. For real-time information on affected area and expected duration please see http://www.swpc.noaa.gov/products/d-region-absorption-predictions-d-rap."
+ },
+ {
+  "product_id": "K05A",
+  "issue_datetime": "2026-07-04 20:22:27.850",
+  "message": "Space Weather Message Code: ALTK05\r\nSerial Number: 2037\r\nIssue Time: 2026 Jul 04 2022 UTC\r\n\r\nALERT: Geomagnetic K-index of 5 \nThreshold Reached: 2026 Jul 04 2018 UTC\nSynoptic Period: 1800-2100\nActive Warning: YES\nNoaa Scale: G1 - Minor\nComment: \r\n\nNOAA Scale: G1 - Minor\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 60 degrees Geomagnetic Latitude.\r\nInduced Currents - Weak power grid fluctuations can occur.\r\nSpacecraft - Minor impact on satellite operations possible.\r\nAurora - Aurora may be visible at high latitudes, i.e., northern tier of the U.S. such as northern Michigan and Maine."
+ },
+ {
+  "product_id": "K06A",
+  "issue_datetime": "2026-07-04 17:00:15.597",
+  "message": "Space Weather Message Code: ALTK06\r\nSerial Number: 723\r\nIssue Time: 2026 Jul 04 1700 UTC\r\n\r\nALERT: Geomagnetic K-index of 6 \nThreshold Reached: 2026 Jul 04 1655 UTC\nSynoptic Period: 1500-1800\nActive Warning: YES\nNoaa Scale: G2 - Moderate\nComment: \r\n\nNOAA Scale: G2 - Moderate\r\n\r\nNOAA Space Weather Scale descriptions can be found at\r\nwww.swpc.noaa.gov/noaa-scales-explanation\r\n\r\nPotential Impacts: Area of impact primarily poleward of 55 degrees Geomagnetic Latitude.\r\nInduced Currents - Power grid fluctuations can occur. High-latitude power systems may experience voltage alarms.\r\nSpacecraft - Satellite orientation irregularities may occur; increased drag on low Earth-orbit satellites is possible.\r\nRadio - HF (high frequency) radio propagation can fade at higher latitudes.\r\nAurora - Aurora may be seen as low as New York to Wisconsin to Washington state."
+ }
+]

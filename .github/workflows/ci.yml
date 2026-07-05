@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    env:
+      # Tests + demos must be fully offline in CI: never touch the network.
+      GEOPULSE_OFFLINE: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+      - name: Run tests
+        run: pytest -q
+      - name: Run all demos (offline)
+        run: python demos/run_all.py
+      - name: Smoke-test CLI
+        run: |
+          geopulse list-sources
+          geopulse --offline export -c all -f datapackage -o /tmp/sa.zip
+          geopulse --offline export -c all -f kmz -o /tmp/sa.kmz
+          python -c "import zipfile; assert 'MANIFEST.xml' in zipfile.ZipFile('/tmp/sa.zip').namelist()"
